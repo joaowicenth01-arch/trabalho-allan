@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111b3b">
+  <title>Rumo | Apresentação final</title>
+  <style>
+    :root{font-family:Inter,"Segoe UI",Arial,sans-serif;color:#15213d;background:#f4f6fb;font-synthesis:none;text-rendering:optimizeLegibility}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 12% 12%,#dfe6ff 0,transparent 34%),#f4f6fb}
+    .deck{width:min(1200px,100%);aspect-ratio:16/9;min-height:540px;background:#fff;border:1px solid #e1e6f0;border-radius:24px;box-shadow:0 24px 70px #1421461a;position:relative;overflow:hidden}
+    .slide{display:none;position:absolute;inset:0;padding:7.2% 8%;overflow:auto}.slide.active{display:flex;flex-direction:column}
+    .cover{background:#111b3b;color:white}.cover:after{content:"";position:absolute;width:38%;aspect-ratio:1;right:8%;top:18%;border-radius:50%;background:radial-gradient(circle at 38% 38%,#a5b4fc 0 6%,#6366f1 6.5% 32%,#3730a3 33% 58%,#222c58 59%);opacity:.95;box-shadow:0 0 0 22px #fff0,0 0 0 23px #ffffff19,0 0 0 64px #ffffff08;pointer-events:none}
+    .cover:before{content:"R";position:absolute;right:17%;top:23%;font-size:clamp(130px,24vw,300px);font-weight:700;line-height:1;color:#fff1;pointer-events:none}
+    .eyebrow{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#6474d8;font-weight:700;margin:0 0 18px}.cover .eyebrow{color:#a5b4fc}
+    h1,h2,p{margin-top:0}h1{font-size:clamp(48px,7vw,88px);line-height:.98;letter-spacing:-.045em;max-width:650px;margin-bottom:24px}h2{font-size:clamp(34px,4vw,52px);line-height:1.04;letter-spacing:-.035em;margin-bottom:24px;max-width:950px}
+    .lead{font-size:clamp(21px,2.2vw,30px);line-height:1.35;color:#596780;max-width:780px}.cover .lead{color:#ccd4eb;max-width:620px}
+    .team{position:absolute;left:8%;bottom:15%;font-size:18px;color:#bdc7e2}.team strong{color:white}
+    .content{font-size:clamp(19px,1.9vw,25px);line-height:1.45;max-width:930px}.content p{margin:0 0 14px}.content ul{padding-left:1.1em;margin:4px 0}.content li{margin:.3em 0}
+    .columns{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}.label{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:#707b94;font-weight:700;margin-bottom:10px}.fact{font-size:clamp(19px,1.8vw,24px);line-height:1.4}.callout{border-left:4px solid #4f46e5;padding:12px 18px;background:#f4f5ff;border-radius:0 12px 12px 0;font-size:19px;line-height:1.4;margin-top:16px}
+    .flow{display:flex;align-items:stretch;gap:14px;margin:25px 0}.flow div{flex:1;border-top:3px solid #4f46e5;background:#f4f5ff;padding:16px;border-radius:0 12px 12px 12px;font-size:18px;line-height:1.35}.flow b{display:block;margin-bottom:8px;color:#34328f}.muted{font-size:17px;color:#67738c;line-height:1.45}
+    .metric-list{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:10px}.metric{padding:18px 14px;border-top:3px solid #bcc5da;background:#f7f8fc;font-size:18px;line-height:1.35}.metric strong{display:block;margin-top:12px;font-size:20px;color:#7d3442}
+    .close{background:#111b3b;color:white}.close .lead{color:#cbd4ea}
+    .footer{position:absolute;left:8%;right:8%;bottom:4.5%;display:flex;justify-content:space-between;align-items:center;color:#758099;font-size:14px;pointer-events:none}.cover .footer,.close .footer{color:#b9c4e0}.footer .time{font-weight:700}
+    .controls{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:#111b3b;color:#fff;padding:8px 12px;border-radius:999px;box-shadow:0 8px 28px #111b3b45;z-index:5}.controls button{background:transparent;color:white;border:0;border-radius:50%;width:36px;height:36px;font-size:20px;cursor:pointer}.controls button:hover{background:#ffffff20}.controls button:focus-visible{outline:3px solid #a5b4fc}.count{min-width:74px;text-align:center;font-size:14px;font-variant-numeric:tabular-nums}.progress{position:absolute;top:0;left:0;height:5px;background:#a5b4fc;transition:width .2s;width:0;z-index:4}
+    @media(max-width:700px){body{padding:10px}.deck{aspect-ratio:auto;min-height:calc(100vh - 82px);border-radius:16px}.slide{padding:9% 7% 70px}.cover:after{width:28%;right:9%;top:10%}.cover:before{right:13%;top:12%;font-size:120px}.team{left:7%;bottom:18%}.columns,.metric-list{grid-template-columns:1fr;gap:12px}.flow{flex-direction:column}.footer{left:7%;right:7%;bottom:3%}.content{font-size:18px}}
+    @media print{body{display:block;padding:0;background:#fff}.deck{width:100%;aspect-ratio:auto;min-height:0;border:0;border-radius:0;box-shadow:none;overflow:visible}.slide,.slide.active{display:flex!important;position:relative;width:100%;height:56.25vw;min-height:0;page-break-after:always;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}.controls{display:none}.progress{display:none}}
+  </style>
+</head>
+<body>
+  <main class="deck" aria-label="Apresentação final do projeto Rumo">
+    <div class="progress" id="progress"></div>
+    <section class="slide cover active" data-time="00:15" aria-label="Slide 1 de 11">
+      <p class="eyebrow">Projeto final · Alta Performance Mobile</p>
+      <h1>Rumo</h1>
+      <p class="lead">Uma trilha de estudos para organizar o próximo passo.</p>
+      <div class="team"><strong>Equipe:</strong> [inserir nomes dos integrantes]</div>
+      <div class="footer"><span>Protótipo web mobile-first</span><span class="time">00:15</span></div>
+    </section>
+    <section class="slide" data-time="00:45" aria-label="Slide 2 de 11">
+      <p class="eyebrow">01 · Introdução e contexto</p>
+      <h2>O problema é manter o estudo organizado</h2>
+      <div class="columns content">
+        <div><div class="label">Necessidade</div><p>Transformar matérias e tópicos em uma rotina que o estudante consiga acompanhar.</p></div>
+        <div><div class="label">Resposta do Rumo</div><p>Trilha de estudos, foco Pomodoro, flashcards e indicadores de progresso em uma interface.</p></div>
+      </div>
+      <div class="callout">Desafio de desempenho: manter a interface responsiva enquanto o estado e as listas locais crescem.</div>
+      <div class="footer"><span>Introdução e contexto</span><span class="time">00:45 · total 01:00</span></div>
+    </section>
+    <section class="slide" data-time="00:45" aria-label="Slide 3 de 11">
+      <p class="eyebrow">02 · Stack tecnológica</p>
+      <h2>A entrega atual é um protótipo web</h2>
+      <div class="flow content">
+        <div><b>HTML</b>Documento único para abrir em navegador.</div>
+        <div><b>React</b>Interface compilada e embutida no arquivo.</div>
+        <div><b>Tailwind CDN</b>Estilos e fonte Inter carregados externamente.</div>
+        <div><b>localStorage</b>Estado de estudo persistido no navegador.</div>
+      </div>
+      <p class="muted">O projeto não contém pacote Android/iOS nativo nem backend. O primeiro carregamento precisa buscar recursos na rede.</p>
+      <div class="footer"><span>Stack tecnológica</span><span class="time">00:45 · total 01:45</span></div>
+    </section>
+    <section class="slide" data-time="00:45" aria-label="Slide 4 de 11">
+      <p class="eyebrow">02 · Arquitetura</p>
+      <h2>O estado e as telas vivem no cliente</h2>
+      <div class="flow content">
+        <div><b>Interface React</b>Telas e componentes do protótipo.</div>
+        <div><b>Contexto de estudo</b>Compartilha sessão e progresso entre telas.</div>
+        <div><b>Armazenamento local</b>JSON no navegador, sem sincronização remota.</div>
+      </div>
+      <div class="callout">Web Crypto é usada de forma assíncrona para o hash demonstrativo. O login e o perfil de administrador continuam simulados no cliente.</div>
+      <div class="footer"><span>Arquitetura</span><span class="time">00:45 · total 02:30</span></div>
+    </section>
+    <section class="slide" data-time="01:00" aria-label="Slide 5 de 11">
+      <p class="eyebrow">03 · Demonstração prática</p>
+      <h2>Caminho feliz: organizar a trilha</h2>
+      <div class="content">
+        <ul><li>Entrar com uma conta de exemplo.</li><li>Abrir a tela inicial e a trilha.</li><li>Concluir um tópico e observar o progresso.</li></ul>
+      </div>
+      <div class="callout">Demonstração ao vivo: abra <strong>index.html</strong> no aparelho e percorra as telas.</div>
+      <p class="muted">As contas e os dados são exemplos locais do protótipo.</p>
+      <div class="footer"><span>Demo · trilha</span><span class="time">01:00 · total 03:30</span></div>
+    </section>
+    <section class="slide" data-time="01:00" aria-label="Slide 6 de 11">
+      <p class="eyebrow">03 · Demonstração prática</p>
+      <h2>Caminho feliz: foco e revisão</h2>
+      <div class="content">
+        <ul><li>Iniciar uma sessão Pomodoro ligada a um tópico.</li><li>Revisar flashcards.</li><li>Mostrar XP, nível, ofensiva e meta semanal.</li></ul>
+      </div>
+      <div class="callout">Observe a resposta em cada interação. Não informe FPS sem uma captura de profiling.</div>
+      <div class="footer"><span>Demo · foco e flashcards</span><span class="time">01:00 · total 04:30</span></div>
+    </section>
+    <section class="slide" data-time="01:10" aria-label="Slide 7 de 11">
+      <p class="eyebrow">04 · Mergulho técnico</p>
+      <h2>O hash usa a API assíncrona do navegador</h2>
+      <div class="columns content">
+        <div><div class="label">Implementado</div><p><code>crypto.subtle.digest</code> é chamado com <code>await</code> na rotina demonstrativa de senha.</p></div>
+        <div><div class="label">Limite</div><p>A carga é pequena e não foi medida. SHA-256 não é adequado para guardar senhas em produção.</p></div>
+      </div>
+      <div class="callout">Não é uma medição de ganho: é uma decisão de implementação que precisa de profiling no aparelho.</div>
+      <div class="footer"><span>Concorrência e assincronismo</span><span class="time">01:10 · total 05:40</span></div>
+    </section>
+    <section class="slide" data-time="01:10" aria-label="Slide 8 de 11">
+      <p class="eyebrow">04 · Mergulho técnico</p>
+      <h2>Os dados de estudo ficam no aparelho</h2>
+      <div class="columns content">
+        <div><div class="label">Benefício atual</div><p>As ações de estudo não esperam uma chamada ao servidor. Depois dos recursos iniciais, o estado usado pelo protótipo é local.</p></div>
+        <div><div class="label">Custo a observar</div><p>O estado é serializado como JSON e salvo quando muda. O armazenamento síncrono pode pesar conforme o volume cresce.</p></div>
+      </div>
+      <div class="callout">Próxima medição: tempo de gravação e resposta da tela com uma trilha maior.</div>
+      <div class="footer"><span>Persistência local</span><span class="time">01:10 · total 06:50</span></div>
+    </section>
+    <section class="slide" data-time="01:10" aria-label="Slide 9 de 11">
+      <p class="eyebrow">04 · Mergulho técnico</p>
+      <h2>A próxima otimização depende do volume</h2>
+      <div class="columns content">
+        <div><div class="label">A avaliar</div><p>Paginação ou renderização virtual da lista administrativa e busca com atraso curto, se os dados de teste mostrarem custo de renderização.</p></div>
+        <div><div class="label">Ainda não comprovado</div><p>O protótipo não demonstra reciclagem de listas, lazy loading, cache de imagens, Workers para tarefas pesadas nem prevenção de vazamentos.</p></div>
+      </div>
+      <div class="callout">Apresentar como próxima etapa, não como otimização já aplicada.</div>
+      <div class="footer"><span>Otimização de interface</span><span class="time">01:10 · total 08:00</span></div>
+    </section>
+    <section class="slide" data-time="01:30" aria-label="Slide 10 de 11">
+      <p class="eyebrow">05 · Métricas e profiling</p>
+      <h2>As métricas ainda precisam ser coletadas</h2>
+      <p class="lead">Não há resultados de profiling no material recebido. Preencha os campos com medidas reais, no mesmo aparelho e nas mesmas condições.</p>
+      <div class="metric-list">
+        <div class="metric">Cold start mediano<br><strong>[medir · 5 tentativas]</strong></div>
+        <div class="metric">Long tasks / fluidez<br><strong>[Chrome DevTools]</strong></div>
+        <div class="metric">Memória após uso<br><strong>[registrar ferramenta]</strong></div>
+      </div>
+      <p class="muted">Anote aparelho, navegador, versão, tamanho dos dados e método. Para “antes vs. depois”, repita o mesmo cenário após uma alteração real.</p>
+      <div class="footer"><span>Métricas e profiling</span><span class="time">01:30 · total 09:30</span></div>
+    </section>
+    <section class="slide close" data-time="00:30" aria-label="Slide 11 de 11">
+      <p class="eyebrow">06 · Lições e encerramento</p>
+      <h2>Próximo passo: medir e proteger os dados</h2>
+      <p class="lead">O protótipo mostra uma rotina de estudos local. Desempenho em escala e segurança ainda precisam ser avaliados.</p>
+      <div class="content"><p>“Vamos medir com dados maiores e substituir a autenticação local por um serviço seguro. Obrigado.”</p></div>
+      <div class="footer"><span>Encerramento</span><span class="time">00:30 · total 10:00</span></div>
+    </section>
+  </main>
+  <nav class="controls" aria-label="Controles da apresentação">
+    <button type="button" id="previous" aria-label="Slide anterior">‹</button>
+    <span class="count" id="count" aria-live="polite">1 / 11</span>
+    <button type="button" id="next" aria-label="Próximo slide">›</button>
+  </nav>
+  <script>
+    (()=>{
+      const slides=[...document.querySelectorAll('.slide')];
+      const count=document.getElementById('count');
+      const progress=document.getElementById('progress');
+      let index=0;
+      function show(next){
+        index=Math.max(0,Math.min(slides.length-1,next));
+        slides.forEach((slide,i)=>{slide.classList.toggle('active',i===index);slide.setAttribute('aria-hidden',String(i!==index));});
+        count.textContent=`${index+1} / ${slides.length}`;
+        progress.style.width=`${(index+1)/slides.length*100}%`;
+        document.getElementById('previous').disabled=index===0;
+        document.getElementById('next').disabled=index===slides.length-1;
+      }
+      document.getElementById('previous').addEventListener('click',()=>show(index-1));
+      document.getElementById('next').addEventListener('click',()=>show(index+1));
+      document.addEventListener('keydown',event=>{
+        if(['ArrowRight',' ','PageDown'].includes(event.key)){event.preventDefault();show(index+1);}
+        if(['ArrowLeft','PageUp'].includes(event.key)){event.preventDefault();show(index-1);}
+        if(event.key==='Home')show(0);
+        if(event.key==='End')show(slides.length-1);
+      });
+      show(0);
+    })();
+  </script>
+</body>
+</html>
